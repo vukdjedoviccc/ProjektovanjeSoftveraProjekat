@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Korisnik\\Desktop\\Projekat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F29D685B-B870-4EEC-A4CA-FD532939A44B}|UnitTestovi\\UnitTestovi.csproj|c:\\users\\korisnik\\desktop\\projekat\\unittestovi\\addsotests\\addclienttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F29D685B-B870-4EEC-A4CA-FD532939A44B}|UnitTestovi\\UnitTestovi.csproj|solutionrelative:unittestovi\\addsotests\\addclienttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E3062B5-9D9B-4AB7-9E6C-D75F81C99AF7}|Client.Forms\\Client.Forms.csproj|c:\\users\\korisnik\\desktop\\projekat\\client.forms\\guicontroller\\addbillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E3062B5-9D9B-4AB7-9E6C-D75F81C99AF7}|Client.Forms\\Client.Forms.csproj|solutionrelative:client.forms\\guicontroller\\addbillcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A09D254-738D-4E98-99C5-CAB72BFA1423}|Server.ApplicationLogic\\Server.ApplicationLogic.csproj|c:\\users\\korisnik\\desktop\\projekat\\server.applicationlogic\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A09D254-738D-4E98-99C5-CAB72BFA1423}|Server.ApplicationLogic\\Server.ApplicationLogic.csproj|solutionrelative:server.applicationlogic\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC18DC4E-AF47-4FC7-8118-6E616A9C95A5}|Server.SystemOperations\\Server.SystemOperations.csproj|c:\\users\\korisnik\\desktop\\projekat\\server.systemoperations\\systemoperationbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC18DC4E-AF47-4FC7-8118-6E616A9C95A5}|Server.SystemOperations\\Server.SystemOperations.csproj|solutionrelative:server.systemoperations\\systemoperationbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC18DC4E-AF47-4FC7-8118-6E616A9C95A5}|Server.SystemOperations\\Server.SystemOperations.csproj|c:\\users\\korisnik\\desktop\\projekat\\server.systemoperations\\klijentso\\izmeniklijentaso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC18DC4E-AF47-4FC7-8118-6E616A9C95A5}|Server.SystemOperations\\Server.SystemOperations.csproj|solutionrelative:server.systemoperations\\klijentso\\izmeniklijentaso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1050A82C-18FA-4684-BDA4-AD48A752F8D6}|Common.Domain\\Common.Domain.csproj|c:\\users\\korisnik\\desktop\\projekat\\common.domain\\klijent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1050A82C-18FA-4684-BDA4-AD48A752F8D6}|Common.Domain\\Common.Domain.csproj|solutionrelative:common.domain\\klijent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 905,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IzmeniKlijentaSO.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Server.SystemOperations\\KlijentSO\\IzmeniKlijentaSO.cs",
+              "RelativeDocumentMoniker": "Server.SystemOperations\\KlijentSO\\IzmeniKlijentaSO.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Server.SystemOperations\\KlijentSO\\IzmeniKlijentaSO.cs",
+              "RelativeToolTip": "Server.SystemOperations\\KlijentSO\\IzmeniKlijentaSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:19:35.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SystemOperationBase.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Server.SystemOperations\\SystemOperationBase.cs",
+              "RelativeDocumentMoniker": "Server.SystemOperations\\SystemOperationBase.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Server.SystemOperations\\SystemOperationBase.cs",
+              "RelativeToolTip": "Server.SystemOperations\\SystemOperationBase.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwAkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:13:26.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Server.ApplicationLogic\\Controller.cs",
+              "RelativeDocumentMoniker": "Server.ApplicationLogic\\Controller.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Server.ApplicationLogic\\Controller.cs",
+              "RelativeToolTip": "Server.ApplicationLogic\\Controller.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAACcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:48:46.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddBillController.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Client.Forms\\GUIController\\AddBillController.cs",
+              "RelativeDocumentMoniker": "Client.Forms\\GUIController\\AddBillController.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Client.Forms\\GUIController\\AddBillController.cs",
+              "RelativeToolTip": "Client.Forms\\GUIController\\AddBillController.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:48:14.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddClientTests.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\Projekat\\UnitTestovi\\AddSOTests\\AddClientTests.cs",
+              "RelativeDocumentMoniker": "UnitTestovi\\AddSOTests\\AddClientTests.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\Projekat\\UnitTestovi\\AddSOTests\\AddClientTests.cs",
+              "RelativeToolTip": "UnitTestovi\\AddSOTests\\AddClientTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:33:57.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 905,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "fe639dfd-7ea5-4770-9ee8-f64118d1ce89",
+        "Display": 1,
+        "X": 665,
+        "Y": 260,
+        "Width": 1241,
+        "Height": 592,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Klijent.cs",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Common.Domain\\Klijent.cs",
+              "RelativeDocumentMoniker": "Common.Domain\\Klijent.cs",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\Projekat\\Common.Domain\\Klijent.cs",
+              "RelativeToolTip": "Common.Domain\\Klijent.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA0wDcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:56:02.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

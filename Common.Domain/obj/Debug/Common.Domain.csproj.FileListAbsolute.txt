@@ -1,0 +1,30 @@
+C:\Users\Filip\Desktop\Projekat\Common.Domain\bin\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\Projekat\Common.Domain\bin\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.csproj.AssemblyReference.cache
+C:\Users\Filip\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Filip\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\ide gas\Common.Domain\bin\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\ide gas\Common.Domain\bin\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\ide gas\Common.Domain\obj\Debug\Common.Domain.csproj.AssemblyReference.cache
+C:\Users\Filip\Desktop\ide gas\Common.Domain\obj\Debug\Common.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Filip\Desktop\ide gas\Common.Domain\obj\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\ide gas\Common.Domain\obj\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\diplomski\Common.Domain\bin\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\diplomski\Common.Domain\bin\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\diplomski\Common.Domain\obj\Debug\Common.Domain.csproj.AssemblyReference.cache
+C:\Users\Filip\Desktop\diplomski\Common.Domain\obj\Debug\Common.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Filip\Desktop\diplomski\Common.Domain\obj\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\diplomski\Common.Domain\obj\Debug\Common.Domain.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Common.Domain\bin\Debug\Common.Domain.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Common.Domain\bin\Debug\Common.Domain.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Common.Domain\obj\Debug\Common.Domain.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Common.Domain\obj\Debug\Common.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Common.Domain\obj\Debug\Common.Domain.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Common.Domain\obj\Debug\Common.Domain.pdb
+C:\Users\Korisnik\Desktop\Projekat\Common.Domain\bin\Debug\Common.Domain.dll
+C:\Users\Korisnik\Desktop\Projekat\Common.Domain\bin\Debug\Common.Domain.pdb
+C:\Users\Korisnik\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.dll
+C:\Users\Korisnik\Desktop\Projekat\Common.Domain\obj\Debug\Common.Domain.pdb

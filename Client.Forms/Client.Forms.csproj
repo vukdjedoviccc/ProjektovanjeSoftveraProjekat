@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0E3062B5-9D9B-4AB7-9E6C-D75F81C99AF7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Client.Forms</RootNamespace>
+    <AssemblyName>Client.Forms</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FluentValidation, Version=11.0.0.0, Culture=neutral, PublicKeyToken=7de548da2fbae0f0, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentValidation.11.8.1\lib\netstandard2.0\FluentValidation.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Exceptions\ServerCommunicationException.cs" />
+    <Compile Include="Exceptions\SystemOperationException.cs" />
+    <Compile Include="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUIController\AddBillController.cs" />
+    <Compile Include="GUIController\AddClientController.cs" />
+    <Compile Include="GUIController\AddComponentController.cs" />
+    <Compile Include="GUIController\AddComputerController.cs" />
+    <Compile Include="GUIController\DeleteComputerController.cs" />
+    <Compile Include="GUIController\EditClientController.cs" />
+    <Compile Include="GUIController\EditComputerController.cs" />
+    <Compile Include="GUIController\FindClientsController.cs" />
+    <Compile Include="GUIController\FindComputersController.cs" />
+    <Compile Include="GUIController\LoginController.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ServerCommunication\Communication.cs" />
+    <Compile Include="Session\SessionData.cs" />
+    <Compile Include="UserControls\Bill\UCAddBill.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Bill\UCAddBill.Designer.cs">
+      <DependentUpon>UCAddBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Component\UCAddComponent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Component\UCAddComponent.Designer.cs">
+      <DependentUpon>UCAddComponent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Client\UCAddClient.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Client\UCAddClient.Designer.cs">
+      <DependentUpon>UCAddClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Client\UCEditClient.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Client\UCEditClient.Designer.cs">
+      <DependentUpon>UCEditClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Client\UCFindClients.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Client\UCFindClients.Designer.cs">
+      <DependentUpon>UCFindClients.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCAddComputer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCAddComputer.Designer.cs">
+      <DependentUpon>UCAddComputer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCDeleteComputer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCDeleteComputer.Designer.cs">
+      <DependentUpon>UCDeleteComputer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCEditComputer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCEditComputer.Designer.cs">
+      <DependentUpon>UCEditComputer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCFindComputers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Computer\UCFindComputers.Designer.cs">
+      <DependentUpon>UCFindComputers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Validators\BillValidator.cs" />
+    <Compile Include="Validators\ClientValidator.cs" />
+    <Compile Include="Validators\ComponentValidator.cs" />
+    <Compile Include="Validators\ComputerValidator.cs" />
+    <Compile Include="Validators\LoginValidator.cs" />
+    <EmbeddedResource Include="FrmLogin.resx">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="UserControls\Bill\UCAddBill.resx">
+      <DependentUpon>UCAddBill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Component\UCAddComponent.resx">
+      <DependentUpon>UCAddComponent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Client\UCAddClient.resx">
+      <DependentUpon>UCAddClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Client\UCEditClient.resx">
+      <DependentUpon>UCEditClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Client\UCFindClients.resx">
+      <DependentUpon>UCFindClients.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Computer\UCAddComputer.resx">
+      <DependentUpon>UCAddComputer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Computer\UCDeleteComputer.resx">
+      <DependentUpon>UCDeleteComputer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Computer\UCEditComputer.resx">
+      <DependentUpon>UCEditComputer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Computer\UCFindComputers.resx">
+      <DependentUpon>UCFindComputers.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\Common.Domain.Dvorana.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.IDomainObject.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Igrac.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Klijent.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Komponenta.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Racunar.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Specifikacija.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Statistika.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.StavkaRacuna.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Tim.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Utakmica.datasource" />
+    <None Include="Properties\DataSources\Common.Domain.Zaposleni.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\Common.Communication\Common.Communication.csproj">
+      <Project>{C27A7023-F361-4DA1-AD2D-7CA67A31DB2D}</Project>
+      <Name>Common.Communication</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Domain\Common.Domain.csproj">
+      <Project>{1050a82c-18fa-4684-bda4-ad48a752f8d6}</Project>
+      <Name>Common.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

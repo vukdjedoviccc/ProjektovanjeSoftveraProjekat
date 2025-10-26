@@ -1,0 +1,116 @@
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.Main.exe.config
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.Main.exe
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.Main.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.csproj.AssemblyReference.cache
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.FrmServer.resources
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.Properties.Resources.resources
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.csproj.GenerateResource.cache
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.csproj.CoreCompileInputs.cache
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.exe
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Common.Communication.dll
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.ApplicationLogic.dll
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.SystemOperations.dll
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.Repository.dll
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.DatabaseBroker.dll
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Common.Communication.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.ApplicationLogic.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.SystemOperations.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.Repository.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\bin\Debug\Server.DatabaseBroker.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.Main.exe.config
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.Main.exe
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.Main.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Common.Communication.dll
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.ApplicationLogic.dll
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.SystemOperations.dll
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.Repository.dll
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.DatabaseBroker.dll
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Common.Communication.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.ApplicationLogic.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.SystemOperations.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.Repository.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\bin\Debug\Server.DatabaseBroker.pdb
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.csproj.AssemblyReference.cache
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.FrmServer.resources
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.Properties.Resources.resources
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.csproj.GenerateResource.cache
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.csproj.CoreCompileInputs.cache
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.csproj.CopyComplete
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.exe
+C:\Users\Filip\Desktop\ide gas\Server.Main\obj\Debug\Server.Main.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.Main.exe.config
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.Main.exe
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.Main.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Common.Communication.dll
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Common.Domain.dll
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.ApplicationLogic.dll
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.SystemOperations.dll
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.Repository.dll
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.DatabaseBroker.dll
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Common.Communication.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Common.Domain.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.ApplicationLogic.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.SystemOperations.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.Repository.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\bin\Debug\Server.DatabaseBroker.pdb
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.csproj.AssemblyReference.cache
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.FrmServer.resources
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.Properties.Resources.resources
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.csproj.GenerateResource.cache
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.csproj.CoreCompileInputs.cache
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.csproj.CopyComplete
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.exe
+C:\Users\Filip\Desktop\diplomski\Server.Main\obj\Debug\Server.Main.pdb
+C:\Users\Filip\Desktop\Projekat\Server.Main\obj\Debug\Server.M.E86DB53E.Up2Date
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.exe
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.Main.exe.config
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.Main.exe
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.Main.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Common.Communication.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Common.Domain.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.ApplicationLogic.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.SystemOperations.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.Repository.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.DatabaseBroker.dll
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Common.Communication.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Common.Domain.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.ApplicationLogic.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.SystemOperations.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.Repository.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\bin\Debug\Server.DatabaseBroker.pdb
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.FrmServer.resources
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.Properties.Resources.resources
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.csproj.GenerateResource.cache
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.M.E86DB53E.Up2Date
+C:\Users\Korisnik\Desktop\wetransfer_projekat-djedara_2025-09-05_1917\Projekat Djedara\Projekat\Server.Main\obj\Debug\Server.Main.exe.config
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.Main.exe.config
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.Main.exe
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.Main.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Common.Communication.dll
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Common.Domain.dll
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.ApplicationLogic.dll
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.SystemOperations.dll
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.Repository.dll
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.DatabaseBroker.dll
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Common.Communication.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Common.Domain.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.ApplicationLogic.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.SystemOperations.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.Repository.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\bin\Debug\Server.DatabaseBroker.pdb
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.csproj.AssemblyReference.cache
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.FrmServer.resources
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.Properties.Resources.resources
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.csproj.GenerateResource.cache
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.M.E86DB53E.Up2Date
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.exe
+C:\Users\Korisnik\Desktop\Projekat\Server.Main\obj\Debug\Server.Main.pdb
